@@ -1,3 +1,10 @@
+// Sunset Sorbet Grand Prix — entrypoint for the make.fun kart racer bounty.
+// The game itself is one self-contained page, game/index.html: a pseudo-3D
+// seaside circuit at golden hour, seven rival karts, drift-charged boost,
+// star coins, boost pads, a live minimap and a podium finish over two laps.
+// This program hands that page and its four screenshots to the grader and
+// writes the dossier the judge reads, using the vendored make.fun library.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
